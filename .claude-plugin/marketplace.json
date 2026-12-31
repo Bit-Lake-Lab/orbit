@@ -9,7 +9,7 @@
       "description": "Work on an OrbitApp app from your computer: check it here, send it to the draft, test it and publish it.",
       "name": "orbitapp",
       "source": "./plugin",
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   ]
 }

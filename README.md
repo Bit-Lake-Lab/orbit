@@ -73,6 +73,26 @@ In Codex:
 codex mcp add orbit -- orbit mcp
 ```
 
+## Without installing anything
+
+If your agent cannot install `orbit`, connect it over the internet to this MCP
+server:
+
+```
+https://orbitapp.bitlakelab.com/mcp
+```
+
+When it connects, your browser opens: sign in, choose one app and what the
+agent may do. It works on the draft in OrbitApp, with no files on your
+computer. In Claude Code:
+
+```sh
+claude mcp add --transport http orbitapp https://orbitapp.bitlakelab.com/mcp
+```
+
+and approve it with `/mcp`. With a computer, `orbit` is still the better way:
+it runs the whole app and its tests there.
+
 ## What it may do
 
 - The permission is for one app, expires, and can be taken away in your account.

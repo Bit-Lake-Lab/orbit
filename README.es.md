@@ -74,6 +74,26 @@ En Codex:
 codex mcp add orbit -- orbit mcp
 ```
 
+## Sin instalar nada
+
+Si tu agente no puede instalar `orbit`, conéctalo por internet a este servidor
+MCP:
+
+```
+https://orbitapp.bitlakelab.com/mcp
+```
+
+Al conectarlo se abre el navegador: entra, elige una app y qué puede hacer el
+agente. Trabaja en el borrador de OrbitApp, sin archivos en tu PC. En Claude
+Code:
+
+```sh
+claude mcp add --transport http orbitapp https://orbitapp.bitlakelab.com/mcp
+```
+
+y apruébalo con `/mcp`. Si tienes un PC, `orbit` sigue siendo la mejor opción:
+abre la app entera y pasa sus tests ahí.
+
 ## Qué puede hacer
 
 - El permiso es de una sola app, caduca y se puede quitar desde tu cuenta.
