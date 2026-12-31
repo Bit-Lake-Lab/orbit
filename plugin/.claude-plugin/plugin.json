@@ -1,0 +1,15 @@
+{
+  "author": {
+    "name": "Bit Lake Lab",
+    "url": "https://bitlakelab.com"
+  },
+  "description": "Work on an OrbitApp app from your computer: check it here, send it to the draft, test it and publish it.",
+  "homepage": "https://orbitapp.bitlakelab.com",
+  "keywords": [
+    "orbitapp",
+    "apps",
+    "no-code"
+  ],
+  "name": "orbitapp",
+  "version": "0.3.0"
+}

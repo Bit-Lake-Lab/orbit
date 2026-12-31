@@ -1,0 +1,15 @@
+{
+  "description": "What a coding agent needs to work on apps of OrbitApp.",
+  "name": "orbitapp",
+  "owner": {
+    "name": "Bit Lake Lab"
+  },
+  "plugins": [
+    {
+      "description": "Work on an OrbitApp app from your computer: check it here, send it to the draft, test it and publish it.",
+      "name": "orbitapp",
+      "source": "./plugin",
+      "version": "0.3.0"
+    }
+  ]
+}
